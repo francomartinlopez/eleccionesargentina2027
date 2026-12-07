@@ -6,7 +6,7 @@
    Cuando una provincia vota se agrega "real": {"res": "of|amb|op", "ganador": "Nombre (fuerza)", "pct": 45.2, "segundo": "Nombre (fuerza)", "pct2": 30.1, "margen": 15.1, "fecha": "AAAA-MM-DD", "fuente": "escrutinio provisorio|definitivo", "url": "..."}.
    Buenos Aires: "real": {"res": "pc|pa|sa|sc", "texto": "..."}; Ciudad: "real": {"res": "of|amb|op", "texto": "..."}. */
 window.PROV_DATA = {
- "actualizado": "2026-11-23",
+ "actualizado": "2026-12-07",
  "nacionales": {
   "paso": "2027-08-08",
   "general": "2027-10-24",
@@ -138,7 +138,7 @@ window.PROV_DATA = {
   },
   {
    "n": "Río Negro",
-   "fecha": "2027-03-21",
+   "fecha": "2027-05-30",
    "estado": "e",
    "esperado": "amb",
    "efecto": {
@@ -166,7 +166,8 @@ window.PROV_DATA = {
     "op": 15
    },
    "fuente": {
-    "texto": "Estimación propia a partir de elecciones anteriores y notas de prensa (sin anuncio oficial al 20-11-2026)"
+    "texto": "Sin fecha oficial: el gobernador Weretilneck descartó marzo y abril y apunta a mayo o junio (6-12-2026)",
+    "url": "https://www.anroca.com.ar/noticias/2026/12/06/235955-con-la-mira-puesta-en-2027-weretilneck-confirmo-elecciones-desdobladas-y-dejo-definiciones-politicas"
    }
   },
   {
@@ -440,7 +441,7 @@ window.PROV_DATA = {
   {
    "n": "Santa Fe",
    "fecha": "2027-06-13",
-   "estado": "a",
+   "estado": "c",
    "esperado": "amb",
    "efecto": {
     "of": [
@@ -468,13 +469,13 @@ window.PROV_DATA = {
     "op": 10
    },
    "fuente": {
-    "texto": "Cronograma anunciado por el gobernador Pullaro (octubre de 2026); falta el decreto",
-    "url": "https://www.letrap.com.ar/politica/asi-sera-el-cronograma-electoral-santa-fe-2027-paso-el-18-abril-y-generales-el-13-junio-n5427251"
+    "texto": "Decreto 2759/2026 del gobernador Pullaro (1-12-2026)",
+    "url": "https://www.infobae.com/politica/2026/12/01/santa-fe-oficializo-el-calendario-electoral-2027-cuando-seran-las-paso-y-las-generales/"
    }
   },
   {
    "n": "Entre Ríos",
-   "fecha": "2027-06-13",
+   "fecha": "2027-06-06",
    "estado": "e",
    "esperado": "of",
    "efecto": {
@@ -503,7 +504,8 @@ window.PROV_DATA = {
     "op": 25
    },
    "fuente": {
-    "texto": "Estimación propia a partir de elecciones anteriores y notas de prensa (sin anuncio oficial al 20-11-2026)"
+    "texto": "Proyecto del gobierno provincial (24-11-2026): 6 de junio sin PASO provinciales, o junto con la Nación; con dictamen del Senado provincial, falta la ley y la convocatoria",
+    "url": "https://www.elonce.com/politica/el-ejecutivo-envio-al-senado-el-proyecto-para-suspender-las-paso-en-2027-y-propuso-elecciones-el-6-de-junio.htm"
    }
   },
   {
