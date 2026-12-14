@@ -6,7 +6,7 @@
    Cuando una provincia vota se agrega "real": {"res": "of|amb|op", "ganador": "Nombre (fuerza)", "pct": 45.2, "segundo": "Nombre (fuerza)", "pct2": 30.1, "margen": 15.1, "fecha": "AAAA-MM-DD", "fuente": "escrutinio provisorio|definitivo", "url": "..."}.
    Buenos Aires: "real": {"res": "pc|pa|sa|sc", "texto": "..."}; Ciudad: "real": {"res": "of|amb|op", "texto": "..."}. */
 window.PROV_DATA = {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-14",
  "nacionales": {
   "paso": "2027-08-08",
   "general": "2027-10-24",
@@ -504,8 +504,8 @@ window.PROV_DATA = {
     "op": 25
    },
    "fuente": {
-    "texto": "Proyecto del gobierno provincial (24-11-2026): 6 de junio sin PASO provinciales, o junto con la Nación; con dictamen del Senado provincial, falta la ley y la convocatoria",
-    "url": "https://www.elonce.com/politica/el-ejecutivo-envio-al-senado-el-proyecto-para-suspender-las-paso-en-2027-y-propuso-elecciones-el-6-de-junio.htm"
+    "texto": "Proyecto del gobierno provincial con media sanción del Senado (Ámbito, 11-12-2026): suspende las PASO provinciales y habilita desdoblar el 6 de junio; falta Diputados y el decreto de convocatoria",
+    "url": "https://www.ambito.com/entre-rios-se-encamina-suspender-las-paso-y-podria-desdoblar-las-elecciones-n6354870"
    }
   },
   {
